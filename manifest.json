@@ -1,7 +1,7 @@
 {
-  "name": "DARNIX Dating",
-  "short_name": "DARNIX",
-  "description": "Find Your Match with DARNIX",
+  "name": "CLARK Dating",
+  "short_name": "CLARK",
+  "description": "Find Your Match with CLARK",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

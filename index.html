@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clark — Find Your Match</title>
      <link rel="icon" type="images/png" href="images.png">
+     <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 /* ═══════════════════════════════════════
@@ -530,6 +531,15 @@ button { font-family: 'DM Sans', sans-serif; cursor: pointer; border: none; outl
 }
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 </style>
+     <!-- Clark Dating PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<meta name="theme-color" content="#FF4D6D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Clark Dating">
+
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
 </head>
 <body>
 
@@ -1939,6 +1949,18 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 });
 </script>
-
+ <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js')
+      .then(function () {
+        console.log('Clark Dating PWA ready');
+      })
+      .catch(function (error) {
+        console.error('Service Worker error:', error);
+      });
+  });
+}
+</script>
 </body>
 </html>
